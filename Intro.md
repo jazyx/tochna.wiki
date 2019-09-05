@@ -1,0 +1,9 @@
+Tochna is an on-going series of tutorials about building a social language-learning app using Meteor
+
+Building an entire app is a major undertaking. Building a module that does one thing well is easier. Each tutorial focuses on building one small piece of the project, starting from the ground up. This means that you can start anywhere and read whichever tutorials you like, in any order.
+
+Most likely, you found this site because you have a particular problem to solve for the particular project that you are working on right now, and so your time is best spent doing a practical exercise that illustrates one particular concept, and then transferring your new understanding to your own project. In that case, you'll just choose the one tutorial that fits your interest.
+
+In different articles, you'll find insight into topics such as HTML, CSS, JavaScript, Regular Expressions, taking the app offline, React components, MongoDB, and so on. To reach the widest audience, I have chosen to write in plain vanilla JavaScript, as far as possible. You won't find any use of jQuery, Ember or Bootstrap or any other popular libraries. However, Meteor requires you to choose a front-end framework, and I have chosen React. This means that you will often find JSX mixed in with the JavaScript. If you are used to seeing HTML and JavaScript kept separate, JSX might be a surprise.
+
+Just possibly, you are interested in learning how to break a complex app down into simple modules, but not too concerned about the details of developing each module. In that case, the overview of the project may be just what you are looking for.
