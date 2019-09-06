@@ -1,6 +1,6 @@
 # Index of Tutorials
 
-* Creating a reactive component
+* [Creating a reactive component](https://github.com/jazyx/tochna/wiki/Creating-a-reactive-component)
 * Turning a card
 * Importing a text file into MongoDB
 * Showing a list of all cards
